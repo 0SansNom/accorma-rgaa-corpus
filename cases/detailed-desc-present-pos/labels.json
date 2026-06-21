@@ -1,0 +1,10 @@
+{
+  "id": "detailed-desc-present-pos",
+  "source": "seeded",
+  "description": "RGAA 1.6.1 — le graphique complexe est accompagné d'une description détaillée adjacente.",
+  "targetCriteria": ["1.6"],
+  "labels": {
+    "1.6": "conforming"
+  },
+  "heldOut": false
+}

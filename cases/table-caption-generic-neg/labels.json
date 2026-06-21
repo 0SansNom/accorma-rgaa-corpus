@@ -1,0 +1,10 @@
+{
+  "id": "table-caption-generic-neg",
+  "source": "seeded",
+  "description": "RGAA 5.5.1 — la légende (« Tableau 1 ») ne décrit pas le contenu du tableau.",
+  "targetCriteria": ["5.5"],
+  "labels": {
+    "5.5": "non-conforming"
+  },
+  "heldOut": true
+}

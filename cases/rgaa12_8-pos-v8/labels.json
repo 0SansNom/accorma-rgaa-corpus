@@ -1,0 +1,12 @@
+{
+  "id": "rgaa12_8-pos-v8",
+  "source": "seeded",
+  "description": "RGAA 12.8.1 — l'ordre de tabulation suit l'ordre du DOM (aucun tabindex positif).",
+  "targetCriteria": [
+    "12.8"
+  ],
+  "labels": {
+    "12.8": "conforming"
+  },
+  "heldOut": true
+}

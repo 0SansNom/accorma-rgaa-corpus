@@ -1,0 +1,12 @@
+{
+  "id": "rgaa4_7-pos-v11",
+  "source": "seeded",
+  "description": "RGAA 4.7.1 — le média temporel est identifié par un titre ou un texte adjacent.",
+  "targetCriteria": [
+    "4.7"
+  ],
+  "labels": {
+    "4.7": "conforming"
+  },
+  "heldOut": false
+}

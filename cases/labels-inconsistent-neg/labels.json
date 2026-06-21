@@ -1,0 +1,10 @@
+{
+  "id": "labels-inconsistent-neg",
+  "source": "seeded",
+  "description": "RGAA 11.3.1 — deux champs de recherche de même fonction portent des étiquettes différentes (« Rechercher » / « Mot-clé »).",
+  "targetCriteria": ["11.3"],
+  "labels": {
+    "11.3": "non-conforming"
+  },
+  "heldOut": false
+}

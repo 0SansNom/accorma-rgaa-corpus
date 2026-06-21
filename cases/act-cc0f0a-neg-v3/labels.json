@@ -1,0 +1,15 @@
+{
+  "id": "act-cc0f0a-neg-v3",
+  "source": "act-r",
+  "description": "ACT cc0f0a (form field label is descriptive) ≈ RGAA 11.2.1. Cas ACT « Failed Example 3 » (fa5104f9, draft).",
+  "targetCriteria": [
+    "11.2"
+  ],
+  "labels": {
+    "11.2": "non-conforming"
+  },
+  "heldOut": false,
+  "actRule": "cc0f0a",
+  "actTestcaseId": "fa5104f9bd07fe52813d7e511c3cc87c4c1cf232",
+  "actUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/cc0f0a/fa5104f9bd07fe52813d7e511c3cc87c4c1cf232.html"
+}

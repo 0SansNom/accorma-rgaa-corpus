@@ -1,0 +1,12 @@
+{
+  "id": "rgaa11_4-neg-v3",
+  "source": "seeded",
+  "description": "RGAA 11.4 — les champs de même nature ne sont pas regroupés.",
+  "targetCriteria": [
+    "11.4"
+  ],
+  "labels": {
+    "11.4": "non-conforming"
+  },
+  "heldOut": true
+}

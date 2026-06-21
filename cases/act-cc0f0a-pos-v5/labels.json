@@ -1,0 +1,15 @@
+{
+  "id": "act-cc0f0a-pos-v5",
+  "source": "act-r",
+  "description": "ACT cc0f0a (form field label is descriptive) ≈ RGAA 11.2.1. Cas ACT « Passed Example 5 » (b0b11b83, draft).",
+  "targetCriteria": [
+    "11.2"
+  ],
+  "labels": {
+    "11.2": "conforming"
+  },
+  "heldOut": false,
+  "actRule": "cc0f0a",
+  "actTestcaseId": "b0b11b83ebfd0d8ce9d2261ad4efe2a738fa670b",
+  "actUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/cc0f0a/b0b11b83ebfd0d8ce9d2261ad4efe2a738fa670b.html"
+}

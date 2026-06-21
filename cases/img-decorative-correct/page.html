@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Image de décoration correctement ignorée</title>
+  </head>
+  <body>
+    <main>
+      <h1>Bienvenue</h1>
+      <!-- Image purement décorative, alt vide + aria-hidden → conforme RGAA 1.2.
+           axe ne signale rien : seul un jugement IA confirme la conformité. -->
+      <img src="ornement.svg" alt="" aria-hidden="true" />
+      <p>Notre association accompagne les publics éloignés du numérique.</p>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "id": "act-b20e66-neg-v4",
+  "source": "act-r",
+  "description": "ACT b20e66 (identical link names → equivalent purpose) ⊂ RGAA 6.1. Cas ACT « Failed Example 4 » (71d6745f, draft).",
+  "targetCriteria": [
+    "6.1"
+  ],
+  "labels": {
+    "6.1": "non-conforming"
+  },
+  "heldOut": false,
+  "actRule": "b20e66",
+  "actTestcaseId": "71d6745fb37e3348784179c751be9af0b997fa5b",
+  "actUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/b20e66/71d6745fb37e3348784179c751be9af0b997fa5b.html"
+}

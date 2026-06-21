@@ -1,0 +1,12 @@
+{
+  "id": "rgaa13_5-pos-v19",
+  "source": "seeded",
+  "description": "RGAA 13.5 — le texte porté par l'image est restitué dans son alternative.",
+  "targetCriteria": [
+    "13.5"
+  ],
+  "labels": {
+    "13.5": "conforming"
+  },
+  "heldOut": false
+}

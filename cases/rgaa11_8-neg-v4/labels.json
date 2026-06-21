@@ -1,0 +1,12 @@
+{
+  "id": "rgaa11_8-neg-v4",
+  "source": "seeded",
+  "description": "RGAA 11.8 — aucun type ni format attendu n'est indiqué.",
+  "targetCriteria": [
+    "11.8"
+  ],
+  "labels": {
+    "11.8": "non-conforming"
+  },
+  "heldOut": false
+}

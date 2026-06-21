@@ -1,0 +1,12 @@
+{
+  "id": "rgaa11_8-pos-v6",
+  "source": "seeded",
+  "description": "RGAA 11.8 — le type ou le format de données attendu est indiqué.",
+  "targetCriteria": [
+    "11.8"
+  ],
+  "labels": {
+    "11.8": "conforming"
+  },
+  "heldOut": true
+}

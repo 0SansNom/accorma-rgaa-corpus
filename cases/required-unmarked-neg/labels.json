@@ -1,0 +1,10 @@
+{
+  "id": "required-unmarked-neg",
+  "source": "seeded",
+  "description": "RGAA 11.7 — un champ obligatoire n'est identifié par aucune mention.",
+  "targetCriteria": ["11.7"],
+  "labels": {
+    "11.7": "non-conforming"
+  },
+  "heldOut": true
+}

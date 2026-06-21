@@ -1,0 +1,12 @@
+{
+  "id": "rgaa6_1-neg-v2",
+  "source": "seeded",
+  "description": "RGAA 6.1.1 — intitulé de lien non explicite hors contexte, sans contexte qui le complète.",
+  "targetCriteria": [
+    "6.1"
+  ],
+  "labels": {
+    "6.1": "non-conforming"
+  },
+  "heldOut": false
+}

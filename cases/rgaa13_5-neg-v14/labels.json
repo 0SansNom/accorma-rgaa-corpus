@@ -1,0 +1,12 @@
+{
+  "id": "rgaa13_5-neg-v14",
+  "source": "seeded",
+  "description": "RGAA 13.5 — le texte porté par l'image n'est pas restitué (alternative vide).",
+  "targetCriteria": [
+    "13.5"
+  ],
+  "labels": {
+    "13.5": "non-conforming"
+  },
+  "heldOut": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "act-fd3a94-pos-v5",
+  "source": "act-r",
+  "description": "ACT fd3a94 (identical names + same context → same resource) ⊂ RGAA 6.1. Cas ACT « Passed Example 5 » (b55973d2, draft).",
+  "targetCriteria": [
+    "6.1"
+  ],
+  "labels": {
+    "6.1": "conforming"
+  },
+  "heldOut": false,
+  "actRule": "fd3a94",
+  "actTestcaseId": "b55973d2f813b2fa7d0841202c13f65e41ca8823",
+  "actUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/fd3a94/b55973d2f813b2fa7d0841202c13f65e41ca8823.html"
+}

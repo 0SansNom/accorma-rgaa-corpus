@@ -1,0 +1,10 @@
+{
+  "id": "detailed-desc-relevant-pos",
+  "source": "seeded",
+  "description": "RGAA 1.7.1 — la description détaillée restitue l'ensemble de l'information du graphique.",
+  "targetCriteria": ["1.7"],
+  "labels": {
+    "1.7": "conforming"
+  },
+  "heldOut": true
+}

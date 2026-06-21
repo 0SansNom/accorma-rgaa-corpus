@@ -1,0 +1,10 @@
+{
+  "id": "autocomplete-missing-neg",
+  "source": "seeded",
+  "description": "RGAA 11.13 — le champ e-mail ne porte pas d'attribut autocomplete permettant d'identifier sa finalité.",
+  "targetCriteria": ["11.13"],
+  "labels": {
+    "11.13": "non-conforming"
+  },
+  "heldOut": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "act-0va7u6-neg-v2",
+  "source": "act-r",
+  "description": "ACT 0va7u6 (HTML images contain no text) ≈ RGAA 1.8 (image texte). Cas ACT « Failed Example 2 » (45041ac3, approved).",
+  "targetCriteria": [
+    "1.8"
+  ],
+  "labels": {
+    "1.8": "non-conforming"
+  },
+  "heldOut": false,
+  "actRule": "0va7u6",
+  "actTestcaseId": "45041ac39ebf8f9d8ff642ea0bb56e947f0ac76e",
+  "actUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/0va7u6/45041ac39ebf8f9d8ff642ea0bb56e947f0ac76e.html"
+}

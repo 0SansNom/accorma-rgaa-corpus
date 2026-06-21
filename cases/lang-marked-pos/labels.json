@@ -1,0 +1,10 @@
+{
+  "id": "lang-marked-pos",
+  "source": "seeded",
+  "description": "RGAA 8.7.1 — le passage en anglais est signalé par lang=\"en\" sur l'élément concerné.",
+  "targetCriteria": ["8.7"],
+  "labels": {
+    "8.7": "conforming"
+  },
+  "heldOut": true
+}

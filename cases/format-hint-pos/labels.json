@@ -1,0 +1,10 @@
+{
+  "id": "format-hint-pos",
+  "source": "seeded",
+  "description": "RGAA 11.10.1 — le champ date fournit une indication de format explicite.",
+  "targetCriteria": ["11.10"],
+  "labels": {
+    "11.10": "conforming"
+  },
+  "heldOut": false
+}

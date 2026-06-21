@@ -1,0 +1,12 @@
+{
+  "id": "rgaa1_3-pos-v3",
+  "source": "seeded",
+  "description": "RGAA 1.3.1 — l'alternative reprend l'information véhiculée par l'image.",
+  "targetCriteria": [
+    "1.3"
+  ],
+  "labels": {
+    "1.3": "conforming"
+  },
+  "heldOut": false
+}

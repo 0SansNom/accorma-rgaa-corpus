@@ -1,0 +1,15 @@
+{
+  "id": "act-fd3a94-neg-v2",
+  "source": "act-r",
+  "description": "ACT fd3a94 (identical names + same context → same resource) ⊂ RGAA 6.1. Cas ACT « Failed Example 2 » (8dc58c48, draft).",
+  "targetCriteria": [
+    "6.1"
+  ],
+  "labels": {
+    "6.1": "non-conforming"
+  },
+  "heldOut": false,
+  "actRule": "fd3a94",
+  "actTestcaseId": "8dc58c481c594488a331cd267974a324b97c9c98",
+  "actUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/fd3a94/8dc58c481c594488a331cd267974a324b97c9c98.html"
+}

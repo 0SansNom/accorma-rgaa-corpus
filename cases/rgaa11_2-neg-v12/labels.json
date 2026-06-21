@@ -1,0 +1,12 @@
+{
+  "id": "rgaa11_2-neg-v12",
+  "source": "seeded",
+  "description": "RGAA 11.2.1 — l'étiquette n'indique pas la donnée attendue.",
+  "targetCriteria": [
+    "11.2"
+  ],
+  "labels": {
+    "11.2": "non-conforming"
+  },
+  "heldOut": false
+}

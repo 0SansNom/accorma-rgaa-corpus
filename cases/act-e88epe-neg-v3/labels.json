@@ -1,0 +1,15 @@
+{
+  "id": "act-e88epe-neg-v3",
+  "source": "act-r",
+  "description": "ACT e88epe (image not in accessibility tree is decorative) ≈ RGAA 1.2. Cas ACT « Failed Example 3 » (9ff50232, draft).",
+  "targetCriteria": [
+    "1.2"
+  ],
+  "labels": {
+    "1.2": "non-conforming"
+  },
+  "heldOut": false,
+  "actRule": "e88epe",
+  "actTestcaseId": "9ff50232e74195770418bcfb23c1508dfcef639a",
+  "actUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/e88epe/9ff50232e74195770418bcfb23c1508dfcef639a.html"
+}

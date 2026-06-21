@@ -1,0 +1,12 @@
+{
+  "id": "rgaa5_2-pos-v3",
+  "source": "seeded",
+  "description": "RGAA 5.2.1 — le résumé explique la structure et l'organisation du tableau.",
+  "targetCriteria": [
+    "5.2"
+  ],
+  "labels": {
+    "5.2": "conforming"
+  },
+  "heldOut": false
+}

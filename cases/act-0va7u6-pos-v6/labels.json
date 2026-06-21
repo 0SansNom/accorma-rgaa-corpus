@@ -1,0 +1,15 @@
+{
+  "id": "act-0va7u6-pos-v6",
+  "source": "act-r",
+  "description": "ACT 0va7u6 (HTML images contain no text) ≈ RGAA 1.8 (image texte). Cas ACT « Passed Example 6 » (74e69f0f, approved).",
+  "targetCriteria": [
+    "1.8"
+  ],
+  "labels": {
+    "1.8": "conforming"
+  },
+  "heldOut": false,
+  "actRule": "0va7u6",
+  "actTestcaseId": "74e69f0f02fd050e3b3bde3d1e81ca7fbc04670a",
+  "actUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/0va7u6/74e69f0f02fd050e3b3bde3d1e81ca7fbc04670a.html"
+}

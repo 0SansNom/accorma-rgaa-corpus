@@ -1,0 +1,10 @@
+{
+  "id": "detailed-desc-missing-neg",
+  "source": "seeded",
+  "description": "RGAA 1.6.1 — le graphique complexe n'a ni description détaillée adjacente ni lien vers une description.",
+  "targetCriteria": ["1.6"],
+  "labels": {
+    "1.6": "non-conforming"
+  },
+  "heldOut": true
+}

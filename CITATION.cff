@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this corpus, please cite the accompanying paper."
+title: "Accorma RGAA Corpus"
+type: dataset
+authors:
+  - family-names: Ndiaye
+    given-names: Akhmadou
+    affiliation: "MIAGE M2, FEG, Aix-Marseille Université"
+    email: akhmadou.ndiaye@etu.univ-amu.fr
+  - family-names: Chifu
+    given-names: Adrian-Gabriel
+    affiliation: "FEG/LIS, Aix-Marseille Université"
+    email: adrian.chifu@univ-amu.fr
+license: CC-BY-4.0
+date-released: "2026-06-21"
+preferred-citation:
+  type: conference-paper
+  title: "How Much Does an LLM Layer Add to Automated Accessibility Auditing? A Controlled Comparison of axe-core and an LLM-Augmented Pipeline on RGAA 4.1"
+  authors:
+    - family-names: Ndiaye
+      given-names: Akhmadou
+    - family-names: Chifu
+      given-names: Adrian-Gabriel
+  year: 2026

@@ -1,0 +1,15 @@
+{
+  "id": "act-aizyf1-pos-v2",
+  "source": "act-r",
+  "description": "ACT aizyf1 (link is descriptive, hors contexte) ≈ RGAA 6.1. Cas ACT « Passed Example 2 » (9863e3ea, draft).",
+  "targetCriteria": [
+    "6.1"
+  ],
+  "labels": {
+    "6.1": "conforming"
+  },
+  "heldOut": false,
+  "actRule": "aizyf1",
+  "actTestcaseId": "9863e3ea603a1bdde28e5b94f8675579e33a16d7",
+  "actUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/aizyf1/9863e3ea603a1bdde28e5b94f8675579e33a16d7.html"
+}

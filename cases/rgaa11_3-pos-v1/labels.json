@@ -1,0 +1,12 @@
+{
+  "id": "rgaa11_3-pos-v1",
+  "source": "seeded",
+  "description": "RGAA 11.3.1 — les champs de même fonction portent des étiquettes cohérentes.",
+  "targetCriteria": [
+    "11.3"
+  ],
+  "labels": {
+    "11.3": "conforming"
+  },
+  "heldOut": false
+}

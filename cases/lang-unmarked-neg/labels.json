@@ -1,0 +1,10 @@
+{
+  "id": "lang-unmarked-neg",
+  "source": "seeded",
+  "description": "RGAA 8.7.1 — la citation en anglais n'est pas signalée par un attribut lang, alors que la page est en français.",
+  "targetCriteria": ["8.7"],
+  "labels": {
+    "8.7": "non-conforming"
+  },
+  "heldOut": false
+}

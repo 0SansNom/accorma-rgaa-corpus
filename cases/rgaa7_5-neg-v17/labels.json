@@ -1,0 +1,12 @@
+{
+  "id": "rgaa7_5-neg-v17",
+  "source": "seeded",
+  "description": "RGAA 7.5.1 — le message de statut est un bloc neutre, non restitué aux AT.",
+  "targetCriteria": [
+    "7.5"
+  ],
+  "labels": {
+    "7.5": "non-conforming"
+  },
+  "heldOut": true
+}

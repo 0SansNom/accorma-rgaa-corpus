@@ -1,0 +1,12 @@
+{
+  "id": "rgaa8_8-pos-v18",
+  "source": "seeded",
+  "description": "RGAA 8.8.1 — le code de langue correspond à la langue réelle du passage.",
+  "targetCriteria": [
+    "8.8"
+  ],
+  "labels": {
+    "8.8": "conforming"
+  },
+  "heldOut": true
+}

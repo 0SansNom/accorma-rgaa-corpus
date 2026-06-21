@@ -1,0 +1,10 @@
+{
+  "id": "error-inaccessible-neg",
+  "source": "seeded",
+  "description": "RGAA 11.12 — l'erreur est signalée uniquement par une bordure rouge, sans texte associé au champ.",
+  "targetCriteria": ["11.12"],
+  "labels": {
+    "11.12": "non-conforming"
+  },
+  "heldOut": true
+}

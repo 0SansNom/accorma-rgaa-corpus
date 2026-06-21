@@ -1,0 +1,12 @@
+{
+  "id": "rgaa1_2-neg-v19",
+  "source": "seeded",
+  "description": "RGAA 1.2 — image décorative exposée aux AT (alternative non vide).",
+  "targetCriteria": [
+    "1.2"
+  ],
+  "labels": {
+    "1.2": "non-conforming"
+  },
+  "heldOut": true
+}

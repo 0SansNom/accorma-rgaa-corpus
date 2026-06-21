@@ -1,0 +1,15 @@
+{
+  "id": "act-b20e66-pos-v4",
+  "source": "act-r",
+  "description": "ACT b20e66 (identical link names → equivalent purpose) ⊂ RGAA 6.1. Cas ACT « Passed Example 4 » (6f97807f, draft).",
+  "targetCriteria": [
+    "6.1"
+  ],
+  "labels": {
+    "6.1": "conforming"
+  },
+  "heldOut": false,
+  "actRule": "b20e66",
+  "actTestcaseId": "6f97807f5525832037d676099a26cde32e519776",
+  "actUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/b20e66/6f97807f5525832037d676099a26cde32e519776.html"
+}

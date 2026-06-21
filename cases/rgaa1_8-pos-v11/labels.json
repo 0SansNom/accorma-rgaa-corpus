@@ -1,0 +1,12 @@
+{
+  "id": "rgaa1_8-pos-v11",
+  "source": "seeded",
+  "description": "RGAA 1.8.1 — le texte est rendu en texte stylé (CSS), pas en image de texte.",
+  "targetCriteria": [
+    "1.8"
+  ],
+  "labels": {
+    "1.8": "conforming"
+  },
+  "heldOut": false
+}

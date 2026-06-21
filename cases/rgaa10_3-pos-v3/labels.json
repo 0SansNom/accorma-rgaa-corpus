@@ -1,0 +1,12 @@
+{
+  "id": "rgaa10_3-pos-v3",
+  "source": "seeded",
+  "description": "RGAA 10.3.1 — l'ordre du DOM suit l'ordre de lecture visuel.",
+  "targetCriteria": [
+    "10.3"
+  ],
+  "labels": {
+    "10.3": "conforming"
+  },
+  "heldOut": false
+}

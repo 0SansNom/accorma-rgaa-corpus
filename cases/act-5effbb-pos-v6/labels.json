@@ -1,0 +1,15 @@
+{
+  "id": "act-5effbb-pos-v6",
+  "source": "act-r",
+  "description": "ACT 5effbb (link in context is descriptive) ≈ RGAA 6.1 (lien explicite). Cas ACT « Passed Example 6 » (a1e9ff29, draft).",
+  "targetCriteria": [
+    "6.1"
+  ],
+  "labels": {
+    "6.1": "conforming"
+  },
+  "heldOut": false,
+  "actRule": "5effbb",
+  "actTestcaseId": "a1e9ff296f0728e180aeb920beacb26bf88ddb12",
+  "actUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/5effbb/a1e9ff296f0728e180aeb920beacb26bf88ddb12.html"
+}

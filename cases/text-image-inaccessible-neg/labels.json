@@ -1,0 +1,10 @@
+{
+  "id": "text-image-inaccessible-neg",
+  "source": "seeded",
+  "description": "RGAA 13.5 — le texte de l'image promotionnelle (« -20 % ») n'est pas restitué (alternative vide).",
+  "targetCriteria": ["13.5"],
+  "labels": {
+    "13.5": "non-conforming"
+  },
+  "heldOut": true
+}

@@ -1,0 +1,12 @@
+{
+  "id": "rgaa3_3-pos-v13",
+  "source": "seeded",
+  "description": "RGAA 3.3.3 — la couleur du composant contraste suffisamment (≥ 3:1) avec son fond.",
+  "targetCriteria": [
+    "3.3"
+  ],
+  "labels": {
+    "3.3": "conforming"
+  },
+  "heldOut": false
+}

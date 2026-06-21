@@ -1,0 +1,10 @@
+{
+  "id": "img-alt-missing",
+  "source": "seeded",
+  "description": "Image porteuse d'information sans attribut alt. Critère auto détectable par axe-core (image-alt).",
+  "targetCriteria": ["1.1"],
+  "labels": {
+    "1.1": "non-conforming"
+  },
+  "heldOut": false
+}

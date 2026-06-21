@@ -1,0 +1,15 @@
+{
+  "id": "act-c4a8a4-neg-v2",
+  "source": "act-r",
+  "description": "ACT c4a8a4 (page title is descriptive) ≈ RGAA 8.6.1. Cas ACT « Failed Example 2 » (1844d7bc, approved).",
+  "targetCriteria": [
+    "8.6"
+  ],
+  "labels": {
+    "8.6": "non-conforming"
+  },
+  "heldOut": false,
+  "actRule": "c4a8a4",
+  "actTestcaseId": "1844d7bce889d85a80b620468baa804eab3ff2c8",
+  "actUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/c4a8a4/1844d7bce889d85a80b620468baa804eab3ff2c8.html"
+}

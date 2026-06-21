@@ -1,0 +1,12 @@
+{
+  "id": "rgaa11_4-pos-v6",
+  "source": "seeded",
+  "description": "RGAA 11.4 — les champs de même nature sont regroupés (fieldset/legend).",
+  "targetCriteria": [
+    "11.4"
+  ],
+  "labels": {
+    "11.4": "conforming"
+  },
+  "heldOut": true
+}

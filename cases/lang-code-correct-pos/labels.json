@@ -1,0 +1,10 @@
+{
+  "id": "lang-code-correct-pos",
+  "source": "seeded",
+  "description": "RGAA 8.8.1 — le code de langue (lang=\"en\") correspond bien à la langue du passage (anglais).",
+  "targetCriteria": ["8.8"],
+  "labels": {
+    "8.8": "conforming"
+  },
+  "heldOut": false
+}

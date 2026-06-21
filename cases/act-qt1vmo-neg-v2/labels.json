@@ -1,0 +1,15 @@
+{
+  "id": "act-qt1vmo-neg-v2",
+  "source": "act-r",
+  "description": "ACT qt1vmo (image accessible name is descriptive) ≈ RGAA 1.3.1. Cas ACT « Failed Example 2 » (2f7d8259, approved).",
+  "targetCriteria": [
+    "1.3"
+  ],
+  "labels": {
+    "1.3": "non-conforming"
+  },
+  "heldOut": false,
+  "actRule": "qt1vmo",
+  "actTestcaseId": "2f7d82593e287df64b7459695e355a840254255c",
+  "actUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/qt1vmo/2f7d82593e287df64b7459695e355a840254255c.html"
+}

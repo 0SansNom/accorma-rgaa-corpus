@@ -1,0 +1,10 @@
+{
+  "id": "shape-only-neg",
+  "source": "seeded",
+  "description": "RGAA 10.9.1 — la consigne identifie l'action uniquement par sa forme et sa position (« le bouton rond, en bas à droite »).",
+  "targetCriteria": ["10.9"],
+  "labels": {
+    "10.9": "non-conforming"
+  },
+  "heldOut": false
+}

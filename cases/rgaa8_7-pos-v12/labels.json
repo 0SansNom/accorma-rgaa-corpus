@@ -1,0 +1,12 @@
+{
+  "id": "rgaa8_7-pos-v12",
+  "source": "seeded",
+  "description": "RGAA 8.7.1 — le passage dans une autre langue est signalé par l'attribut lang.",
+  "targetCriteria": [
+    "8.7"
+  ],
+  "labels": {
+    "8.7": "conforming"
+  },
+  "heldOut": true
+}

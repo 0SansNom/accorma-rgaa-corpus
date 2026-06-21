@@ -1,0 +1,15 @@
+{
+  "id": "act-e88epe-pos-v5",
+  "source": "act-r",
+  "description": "ACT e88epe (image not in accessibility tree is decorative) ≈ RGAA 1.2. Cas ACT « Passed Example 5 » (59911c86, draft).",
+  "targetCriteria": [
+    "1.2"
+  ],
+  "labels": {
+    "1.2": "conforming"
+  },
+  "heldOut": false,
+  "actRule": "e88epe",
+  "actTestcaseId": "59911c86fd770ba2c98dc1c669f9003c2c7e71ac",
+  "actUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/e88epe/59911c86fd770ba2c98dc1c669f9003c2c7e71ac.html"
+}

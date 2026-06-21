@@ -1,0 +1,12 @@
+{
+  "id": "rgaa11_7-pos-v15",
+  "source": "seeded",
+  "description": "RGAA 11.7 — le caractère obligatoire du champ est explicitement indiqué.",
+  "targetCriteria": [
+    "11.7"
+  ],
+  "labels": {
+    "11.7": "conforming"
+  },
+  "heldOut": false
+}

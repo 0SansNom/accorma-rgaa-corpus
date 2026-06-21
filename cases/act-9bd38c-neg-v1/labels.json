@@ -1,0 +1,15 @@
+{
+  "id": "act-9bd38c-neg-v1",
+  "source": "act-r",
+  "description": "ACT 9bd38c (alternative for visual reference) ≈ RGAA 10.9. Cas ACT « Failed Example 1 » (e25c4256, draft).",
+  "targetCriteria": [
+    "10.9"
+  ],
+  "labels": {
+    "10.9": "non-conforming"
+  },
+  "heldOut": false,
+  "actRule": "9bd38c",
+  "actTestcaseId": "e25c4256ff639ea16f196a9b9fedcdabba540125",
+  "actUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/9bd38c/e25c4256ff639ea16f196a9b9fedcdabba540125.html"
+}

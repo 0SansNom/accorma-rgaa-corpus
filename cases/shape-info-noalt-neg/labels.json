@@ -1,0 +1,10 @@
+{
+  "id": "shape-info-noalt-neg",
+  "source": "seeded",
+  "description": "RGAA 10.10.1 — l'élément sélectionné n'est indiqué que par un encadré, sans alternative textuelle.",
+  "targetCriteria": ["10.10"],
+  "labels": {
+    "10.10": "non-conforming"
+  },
+  "heldOut": true
+}

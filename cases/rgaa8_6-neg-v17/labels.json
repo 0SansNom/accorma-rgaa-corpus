@@ -1,0 +1,12 @@
+{
+  "id": "rgaa8_6-neg-v17",
+  "source": "seeded",
+  "description": "RGAA 8.6.1 — le <title> ne décrit pas le sujet de la page.",
+  "targetCriteria": [
+    "8.6"
+  ],
+  "labels": {
+    "8.6": "non-conforming"
+  },
+  "heldOut": true
+}

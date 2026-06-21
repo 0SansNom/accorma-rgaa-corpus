@@ -1,0 +1,10 @@
+{
+  "id": "color-text-pos",
+  "source": "seeded",
+  "description": "RGAA 3.1.1 — l'information (champs obligatoires) est véhiculée par un astérisque et un texte, pas uniquement par la couleur.",
+  "targetCriteria": ["3.1"],
+  "labels": {
+    "3.1": "conforming"
+  },
+  "heldOut": true
+}

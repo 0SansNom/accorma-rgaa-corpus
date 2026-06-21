@@ -1,0 +1,10 @@
+{
+  "id": "format-missing-neg",
+  "source": "seeded",
+  "description": "RGAA 11.10.1 — le champ date attend un format précis mais n'en donne aucune indication.",
+  "targetCriteria": ["11.10"],
+  "labels": {
+    "11.10": "non-conforming"
+  },
+  "heldOut": true
+}

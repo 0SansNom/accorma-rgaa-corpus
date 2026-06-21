@@ -1,0 +1,15 @@
+{
+  "id": "act-9bd38c-pos-v14",
+  "source": "act-r",
+  "description": "ACT 9bd38c (alternative for visual reference) ≈ RGAA 10.9. Cas ACT « Passed Example 14 » (b1ea0d4d, draft).",
+  "targetCriteria": [
+    "10.9"
+  ],
+  "labels": {
+    "10.9": "conforming"
+  },
+  "heldOut": false,
+  "actRule": "9bd38c",
+  "actTestcaseId": "b1ea0d4d1bb1b2edc85aa84e424b57d5545c705d",
+  "actUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/9bd38c/b1ea0d4d1bb1b2edc85aa84e424b57d5545c705d.html"
+}

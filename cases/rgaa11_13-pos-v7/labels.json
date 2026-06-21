@@ -1,0 +1,12 @@
+{
+  "id": "rgaa11_13-pos-v7",
+  "source": "seeded",
+  "description": "RGAA 11.13 — la finalité du champ est identifiable (attribut autocomplete adéquat).",
+  "targetCriteria": [
+    "11.13"
+  ],
+  "labels": {
+    "11.13": "conforming"
+  },
+  "heldOut": false
+}

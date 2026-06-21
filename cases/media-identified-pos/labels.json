@@ -1,0 +1,10 @@
+{
+  "id": "media-identified-pos",
+  "source": "seeded",
+  "description": "RGAA 4.7.1 — la vidéo est identifiée par un titre adjacent explicite.",
+  "targetCriteria": ["4.7"],
+  "labels": {
+    "4.7": "conforming"
+  },
+  "heldOut": true
+}

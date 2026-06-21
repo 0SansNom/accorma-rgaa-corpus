@@ -1,0 +1,10 @@
+{
+  "id": "media-unidentified-neg",
+  "source": "seeded",
+  "description": "RGAA 4.7.1 — la vidéo n'est identifiée par aucun titre ni texte adjacent.",
+  "targetCriteria": ["4.7"],
+  "labels": {
+    "4.7": "non-conforming"
+  },
+  "heldOut": false
+}

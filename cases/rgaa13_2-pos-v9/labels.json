@@ -1,0 +1,12 @@
+{
+  "id": "rgaa13_2-pos-v9",
+  "source": "seeded",
+  "description": "RGAA 13.2 — l'ouverture dans une nouvelle fenêtre est signalée à l'utilisateur.",
+  "targetCriteria": [
+    "13.2"
+  ],
+  "labels": {
+    "13.2": "conforming"
+  },
+  "heldOut": false
+}

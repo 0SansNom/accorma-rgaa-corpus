@@ -1,0 +1,10 @@
+{
+  "id": "title-generic-neg",
+  "source": "seeded",
+  "description": "RGAA 8.6.1 — le <title> « Document sans titre » ne décrit ni le sujet de la page ni le site.",
+  "targetCriteria": ["8.6"],
+  "labels": {
+    "8.6": "non-conforming"
+  },
+  "heldOut": false
+}

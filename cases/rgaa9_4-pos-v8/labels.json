@@ -1,0 +1,12 @@
+{
+  "id": "rgaa9_4-pos-v8",
+  "source": "seeded",
+  "description": "RGAA 9.4.1 — la citation est balisée avec <blockquote> ou <q>.",
+  "targetCriteria": [
+    "9.4"
+  ],
+  "labels": {
+    "9.4": "conforming"
+  },
+  "heldOut": true
+}

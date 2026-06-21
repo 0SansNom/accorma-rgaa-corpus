@@ -1,0 +1,10 @@
+{
+  "id": "autocomplete-present-pos",
+  "source": "seeded",
+  "description": "RGAA 11.13 — le champ e-mail porte autocomplete=\"email\" (finalité identifiable).",
+  "targetCriteria": ["11.13"],
+  "labels": {
+    "11.13": "conforming"
+  },
+  "heldOut": true
+}

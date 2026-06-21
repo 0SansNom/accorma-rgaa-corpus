@@ -1,0 +1,10 @@
+{
+  "id": "dom-order-reversed-neg",
+  "source": "seeded",
+  "description": "RGAA 10.3.1 — un CSS column-reverse affiche les étapes dans l'ordre inverse du DOM, incohérent avec la lecture.",
+  "targetCriteria": ["10.3"],
+  "labels": {
+    "10.3": "non-conforming"
+  },
+  "heldOut": false
+}

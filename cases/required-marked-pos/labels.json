@@ -1,0 +1,10 @@
+{
+  "id": "required-marked-pos",
+  "source": "seeded",
+  "description": "RGAA 11.7 — le champ obligatoire est clairement identifié (mention « obligatoire »).",
+  "targetCriteria": ["11.7"],
+  "labels": {
+    "11.7": "conforming"
+  },
+  "heldOut": false
+}

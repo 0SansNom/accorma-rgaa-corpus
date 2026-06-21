@@ -1,0 +1,12 @@
+{
+  "id": "rgaa10_10-pos-v19",
+  "source": "seeded",
+  "description": "RGAA 10.10.1 — l'information donnée par la forme/position est doublée d'une alternative textuelle.",
+  "targetCriteria": [
+    "10.10"
+  ],
+  "labels": {
+    "10.10": "conforming"
+  },
+  "heldOut": false
+}

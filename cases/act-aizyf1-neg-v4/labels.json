@@ -1,0 +1,15 @@
+{
+  "id": "act-aizyf1-neg-v4",
+  "source": "act-r",
+  "description": "ACT aizyf1 (link is descriptive, hors contexte) ≈ RGAA 6.1. Cas ACT « Failed Example 4 » (771c36b9, draft).",
+  "targetCriteria": [
+    "6.1"
+  ],
+  "labels": {
+    "6.1": "non-conforming"
+  },
+  "heldOut": false,
+  "actRule": "aizyf1",
+  "actTestcaseId": "771c36b9967faec9926af86041d834b4a108a52e",
+  "actUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/aizyf1/771c36b9967faec9926af86041d834b4a108a52e.html"
+}

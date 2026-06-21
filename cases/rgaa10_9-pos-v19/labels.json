@@ -1,0 +1,12 @@
+{
+  "id": "rgaa10_9-pos-v19",
+  "source": "seeded",
+  "description": "RGAA 10.9.1 — l'action/élément est désigné par son intitulé, pas par sa forme/position.",
+  "targetCriteria": [
+    "10.9"
+  ],
+  "labels": {
+    "10.9": "conforming"
+  },
+  "heldOut": false
+}

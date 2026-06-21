@@ -1,0 +1,12 @@
+{
+  "id": "rgaa3_1-pos-v9",
+  "source": "seeded",
+  "description": "RGAA 3.1.1 — l'information donnée par la couleur est aussi donnée par un autre moyen.",
+  "targetCriteria": [
+    "3.1"
+  ],
+  "labels": {
+    "3.1": "conforming"
+  },
+  "heldOut": false
+}

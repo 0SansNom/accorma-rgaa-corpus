@@ -1,0 +1,15 @@
+{
+  "id": "act-5effbb-neg-v6",
+  "source": "act-r",
+  "description": "ACT 5effbb (link in context is descriptive) ≈ RGAA 6.1 (lien explicite). Cas ACT « Failed Example 6 » (45d884e8, draft).",
+  "targetCriteria": [
+    "6.1"
+  ],
+  "labels": {
+    "6.1": "non-conforming"
+  },
+  "heldOut": false,
+  "actRule": "5effbb",
+  "actTestcaseId": "45d884e81c4ef8234cfbd85d259dd6a64685c9d2",
+  "actUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/5effbb/45d884e81c4ef8234cfbd85d259dd6a64685c9d2.html"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "text-as-styled-pos",
+  "source": "seeded",
+  "description": "RGAA 1.8.1 — le slogan est rendu en texte stylé (CSS), pas en image de texte.",
+  "targetCriteria": ["1.8"],
+  "labels": {
+    "1.8": "conforming"
+  },
+  "heldOut": false
+}

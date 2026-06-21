@@ -1,0 +1,10 @@
+{
+  "id": "error-accessible-pos",
+  "source": "seeded",
+  "description": "RGAA 11.12 — le message d'erreur est associé au champ via aria-describedby et annoncé (role=\"alert\").",
+  "targetCriteria": ["11.12"],
+  "labels": {
+    "11.12": "conforming"
+  },
+  "heldOut": false
+}

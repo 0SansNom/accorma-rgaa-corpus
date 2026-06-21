@@ -1,0 +1,12 @@
+{
+  "id": "rgaa10_3-neg-v7",
+  "source": "seeded",
+  "description": "RGAA 10.3.1 — un CSS inverse l'ordre visuel par rapport au DOM, incohérent avec la lecture.",
+  "targetCriteria": [
+    "10.3"
+  ],
+  "labels": {
+    "10.3": "non-conforming"
+  },
+  "heldOut": true
+}

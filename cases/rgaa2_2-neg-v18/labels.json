@@ -1,0 +1,12 @@
+{
+  "id": "rgaa2_2-neg-v18",
+  "source": "seeded",
+  "description": "RGAA 2.2.1 — le titre du cadre ne décrit pas son contenu.",
+  "targetCriteria": [
+    "2.2"
+  ],
+  "labels": {
+    "2.2": "non-conforming"
+  },
+  "heldOut": false
+}

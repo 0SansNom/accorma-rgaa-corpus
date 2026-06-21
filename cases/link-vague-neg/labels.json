@@ -1,0 +1,10 @@
+{
+  "id": "link-vague-neg",
+  "source": "seeded",
+  "description": "RGAA 6.1.1 — l'intitulé « En savoir plus » n'est pas explicite hors contexte et aucun contexte immédiat ne le complète.",
+  "targetCriteria": ["6.1"],
+  "labels": {
+    "6.1": "non-conforming"
+  },
+  "heldOut": true
+}

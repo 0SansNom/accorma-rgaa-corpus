@@ -1,0 +1,12 @@
+{
+  "id": "rgaa11_12-neg-v1",
+  "source": "seeded",
+  "description": "RGAA 11.12 — l'erreur est signalée visuellement mais non associée/restituée.",
+  "targetCriteria": [
+    "11.12"
+  ],
+  "labels": {
+    "11.12": "non-conforming"
+  },
+  "heldOut": true
+}

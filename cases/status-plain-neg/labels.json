@@ -1,0 +1,10 @@
+{
+  "id": "status-plain-neg",
+  "source": "seeded",
+  "description": "RGAA 7.5.1 — le message de confirmation est un simple bloc sans rôle ni aria-live.",
+  "targetCriteria": ["7.5"],
+  "labels": {
+    "7.5": "non-conforming"
+  },
+  "heldOut": false
+}

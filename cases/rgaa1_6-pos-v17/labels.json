@@ -1,0 +1,12 @@
+{
+  "id": "rgaa1_6-pos-v17",
+  "source": "seeded",
+  "description": "RGAA 1.6.1 — l'image complexe est accompagnée d'une description détaillée (adjacente ou liée).",
+  "targetCriteria": [
+    "1.6"
+  ],
+  "labels": {
+    "1.6": "conforming"
+  },
+  "heldOut": false
+}

@@ -1,0 +1,12 @@
+{
+  "id": "rgaa13_2-neg-v6",
+  "source": "seeded",
+  "description": "RGAA 13.2 — le lien ouvre une nouvelle fenêtre sans le signaler.",
+  "targetCriteria": [
+    "13.2"
+  ],
+  "labels": {
+    "13.2": "non-conforming"
+  },
+  "heldOut": false
+}

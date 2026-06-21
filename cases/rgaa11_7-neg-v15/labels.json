@@ -1,0 +1,12 @@
+{
+  "id": "rgaa11_7-neg-v15",
+  "source": "seeded",
+  "description": "RGAA 11.7 — le champ est obligatoire mais rien ne l'indique à l'utilisateur.",
+  "targetCriteria": [
+    "11.7"
+  ],
+  "labels": {
+    "11.7": "non-conforming"
+  },
+  "heldOut": true
+}

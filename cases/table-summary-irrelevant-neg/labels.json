@@ -1,0 +1,10 @@
+{
+  "id": "table-summary-irrelevant-neg",
+  "source": "seeded",
+  "description": "RGAA 5.2.1 — le résumé (« Tableau. ») n'explique pas la structure du tableau.",
+  "targetCriteria": ["5.2"],
+  "labels": {
+    "5.2": "non-conforming"
+  },
+  "heldOut": false
+}

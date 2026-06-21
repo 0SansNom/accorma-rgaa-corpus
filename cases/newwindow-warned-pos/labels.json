@@ -1,0 +1,10 @@
+{
+  "id": "newwindow-warned-pos",
+  "source": "seeded",
+  "description": "RGAA 13.2 — l'ouverture dans une nouvelle fenêtre est signalée dans l'intitulé.",
+  "targetCriteria": ["13.2"],
+  "labels": {
+    "13.2": "conforming"
+  },
+  "heldOut": true
+}

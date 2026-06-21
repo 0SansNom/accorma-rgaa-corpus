@@ -1,0 +1,12 @@
+{
+  "id": "rgaa11_6-neg-v3",
+  "source": "seeded",
+  "description": "RGAA 11.6 — la légende du regroupement n'est pas pertinente.",
+  "targetCriteria": [
+    "11.6"
+  ],
+  "labels": {
+    "11.6": "non-conforming"
+  },
+  "heldOut": true
+}

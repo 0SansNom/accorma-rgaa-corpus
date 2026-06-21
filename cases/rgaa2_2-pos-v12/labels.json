@@ -1,0 +1,12 @@
+{
+  "id": "rgaa2_2-pos-v12",
+  "source": "seeded",
+  "description": "RGAA 2.2.1 — le titre du cadre décrit son contenu.",
+  "targetCriteria": [
+    "2.2"
+  ],
+  "labels": {
+    "2.2": "conforming"
+  },
+  "heldOut": true
+}

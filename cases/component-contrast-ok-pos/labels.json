@@ -1,0 +1,10 @@
+{
+  "id": "component-contrast-ok-pos",
+  "source": "seeded",
+  "description": "RGAA 3.3.3 — la bordure du champ (#595959 sur blanc, ratio ≈ 7:1) dépasse le seuil 3:1.",
+  "targetCriteria": ["3.3"],
+  "labels": {
+    "3.3": "conforming"
+  },
+  "heldOut": false
+}

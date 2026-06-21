@@ -1,0 +1,12 @@
+{
+  "id": "rgaa10_9-neg-v9",
+  "source": "seeded",
+  "description": "RGAA 10.9.1 — l'élément est identifié uniquement par sa forme, sa taille ou sa position.",
+  "targetCriteria": [
+    "10.9"
+  ],
+  "labels": {
+    "10.9": "non-conforming"
+  },
+  "heldOut": true
+}

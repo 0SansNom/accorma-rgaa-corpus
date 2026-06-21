@@ -1,0 +1,10 @@
+{
+  "id": "labels-uniform-pos",
+  "source": "seeded",
+  "description": "RGAA 11.3.1 — les deux champs de recherche de même fonction portent l'étiquette « Rechercher ».",
+  "targetCriteria": ["11.3"],
+  "labels": {
+    "11.3": "conforming"
+  },
+  "heldOut": true
+}

@@ -1,0 +1,12 @@
+{
+  "id": "rgaa11_10-pos-v7",
+  "source": "seeded",
+  "description": "RGAA 11.10.1 — une indication de format ou un exemple aide la saisie.",
+  "targetCriteria": [
+    "11.10"
+  ],
+  "labels": {
+    "11.10": "conforming"
+  },
+  "heldOut": false
+}

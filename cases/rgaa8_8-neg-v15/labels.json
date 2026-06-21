@@ -1,0 +1,12 @@
+{
+  "id": "rgaa8_8-neg-v15",
+  "source": "seeded",
+  "description": "RGAA 8.8.1 — le code de langue ne correspond pas à la langue réelle du passage.",
+  "targetCriteria": [
+    "8.8"
+  ],
+  "labels": {
+    "8.8": "non-conforming"
+  },
+  "heldOut": true
+}

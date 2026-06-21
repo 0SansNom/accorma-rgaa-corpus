@@ -1,0 +1,10 @@
+{
+  "id": "shape-neutral-pos",
+  "source": "seeded",
+  "description": "RGAA 10.9.1 — la consigne désigne l'action par son intitulé, pas par sa forme ou sa position.",
+  "targetCriteria": ["10.9"],
+  "labels": {
+    "10.9": "conforming"
+  },
+  "heldOut": false
+}

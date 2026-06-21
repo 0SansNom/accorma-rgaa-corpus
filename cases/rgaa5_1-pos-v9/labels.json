@@ -1,0 +1,12 @@
+{
+  "id": "rgaa5_1-pos-v9",
+  "source": "seeded",
+  "description": "RGAA 5.1.1 — le tableau de données complexe est accompagné d'un résumé.",
+  "targetCriteria": [
+    "5.1"
+  ],
+  "labels": {
+    "5.1": "conforming"
+  },
+  "heldOut": false
+}

@@ -1,0 +1,10 @@
+{
+  "id": "datatype-missing-neg",
+  "source": "seeded",
+  "description": "RGAA 11.8 — le champ téléphone n'indique aucun type ni format attendu.",
+  "targetCriteria": ["11.8"],
+  "labels": {
+    "11.8": "non-conforming"
+  },
+  "heldOut": false
+}

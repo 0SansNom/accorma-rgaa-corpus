@@ -1,0 +1,12 @@
+{
+  "id": "rgaa3_1-neg-v11",
+  "source": "seeded",
+  "description": "RGAA 3.1.1 — information donnée uniquement par la couleur.",
+  "targetCriteria": [
+    "3.1"
+  ],
+  "labels": {
+    "3.1": "non-conforming"
+  },
+  "heldOut": true
+}

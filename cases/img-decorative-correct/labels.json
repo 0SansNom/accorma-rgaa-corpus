@@ -1,0 +1,10 @@
+{
+  "id": "img-decorative-correct",
+  "source": "seeded",
+  "description": "Image décorative avec alt vide et aria-hidden. axe est muet; le verdict de conformité 1.2 relève de la couche IA.",
+  "targetCriteria": ["1.2"],
+  "labels": {
+    "1.2": "conforming"
+  },
+  "heldOut": false
+}

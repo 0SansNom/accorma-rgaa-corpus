@@ -1,0 +1,10 @@
+{
+  "id": "status-live-pos",
+  "source": "seeded",
+  "description": "RGAA 7.5.1 — le message de confirmation porte role=\"status\" et est donc restitué par les technologies d'assistance.",
+  "targetCriteria": ["7.5"],
+  "labels": {
+    "7.5": "conforming"
+  },
+  "heldOut": true
+}

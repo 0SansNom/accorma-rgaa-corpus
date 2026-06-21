@@ -1,0 +1,12 @@
+{
+  "id": "rgaa1_7-neg-v7",
+  "source": "seeded",
+  "description": "RGAA 1.7.1 — la description détaillée est présente mais ne restitue pas l'information (vague).",
+  "targetCriteria": [
+    "1.7"
+  ],
+  "labels": {
+    "1.7": "non-conforming"
+  },
+  "heldOut": true
+}

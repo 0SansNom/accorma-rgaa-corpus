@@ -1,0 +1,10 @@
+{
+  "id": "datatype-hinted-pos",
+  "source": "seeded",
+  "description": "RGAA 11.8 — le format attendu du numéro de téléphone est indiqué.",
+  "targetCriteria": ["11.8"],
+  "labels": {
+    "11.8": "conforming"
+  },
+  "heldOut": true
+}

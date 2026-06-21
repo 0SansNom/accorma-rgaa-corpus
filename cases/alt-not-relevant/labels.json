@@ -1,0 +1,10 @@
+{
+  "id": "alt-not-relevant",
+  "source": "seeded",
+  "description": "Image informative dont l'alternative ('image1') n'est pas pertinente. Non-conformité 1.3 détectable seulement par jugement sémantique (IA).",
+  "targetCriteria": ["1.3"],
+  "labels": {
+    "1.3": "non-conforming"
+  },
+  "heldOut": false
+}

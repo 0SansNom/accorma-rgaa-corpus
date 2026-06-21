@@ -1,0 +1,15 @@
+{
+  "id": "act-c4a8a4-pos-v2",
+  "source": "act-r",
+  "description": "ACT c4a8a4 (page title is descriptive) ≈ RGAA 8.6.1. Cas ACT « Passed Example 2 » (107a5e46, approved).",
+  "targetCriteria": [
+    "8.6"
+  ],
+  "labels": {
+    "8.6": "conforming"
+  },
+  "heldOut": false,
+  "actRule": "c4a8a4",
+  "actTestcaseId": "107a5e462b4ad6dd297742a2a177e24d32d27c26",
+  "actUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/c4a8a4/107a5e462b4ad6dd297742a2a177e24d32d27c26.html"
+}

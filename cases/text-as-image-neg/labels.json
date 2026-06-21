@@ -1,0 +1,10 @@
+{
+  "id": "text-as-image-neg",
+  "source": "seeded",
+  "description": "RGAA 1.8.1 — le slogan est une image de texte alors qu'un texte stylé suffirait.",
+  "targetCriteria": ["1.8"],
+  "labels": {
+    "1.8": "non-conforming"
+  },
+  "heldOut": true
+}

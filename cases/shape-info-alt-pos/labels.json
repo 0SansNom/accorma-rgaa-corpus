@@ -1,0 +1,10 @@
+{
+  "id": "shape-info-alt-pos",
+  "source": "seeded",
+  "description": "RGAA 10.10.1 — l'information donnée par l'encadré est doublée d'une mention textuelle « Sélectionné ».",
+  "targetCriteria": ["10.10"],
+  "labels": {
+    "10.10": "conforming"
+  },
+  "heldOut": false
+}

@@ -1,0 +1,10 @@
+{
+  "id": "citation-marked-pos",
+  "source": "seeded",
+  "description": "RGAA 9.4.1 — la citation longue est correctement balisée avec <blockquote>.",
+  "targetCriteria": ["9.4"],
+  "labels": {
+    "9.4": "conforming"
+  },
+  "heldOut": false
+}

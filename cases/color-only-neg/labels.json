@@ -1,0 +1,10 @@
+{
+  "id": "color-only-neg",
+  "source": "seeded",
+  "description": "RGAA 3.1.1 — la consigne distingue les champs obligatoires uniquement par la couleur rouge, sans autre indice.",
+  "targetCriteria": ["3.1"],
+  "labels": {
+    "3.1": "non-conforming"
+  },
+  "heldOut": false
+}

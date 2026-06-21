@@ -1,0 +1,12 @@
+{
+  "id": "rgaa11_12-pos-v10",
+  "source": "seeded",
+  "description": "RGAA 11.12 — l'erreur de saisie est associée au champ et restituée aux AT.",
+  "targetCriteria": [
+    "11.12"
+  ],
+  "labels": {
+    "11.12": "conforming"
+  },
+  "heldOut": true
+}

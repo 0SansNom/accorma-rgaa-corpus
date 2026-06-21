@@ -1,0 +1,12 @@
+{
+  "id": "rgaa3_3-neg-v20",
+  "source": "seeded",
+  "description": "RGAA 3.3.3 — le composant contraste insuffisamment (< 3:1) avec son fond.",
+  "targetCriteria": [
+    "3.3"
+  ],
+  "labels": {
+    "3.3": "non-conforming"
+  },
+  "heldOut": false
+}

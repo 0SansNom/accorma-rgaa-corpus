@@ -1,0 +1,12 @@
+{
+  "id": "rgaa10_10-neg-v17",
+  "source": "seeded",
+  "description": "RGAA 10.10.1 — l'information donnée par la forme/position n'a pas d'alternative textuelle.",
+  "targetCriteria": [
+    "10.10"
+  ],
+  "labels": {
+    "10.10": "non-conforming"
+  },
+  "heldOut": true
+}

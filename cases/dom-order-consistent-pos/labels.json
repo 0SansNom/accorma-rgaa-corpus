@@ -1,0 +1,10 @@
+{
+  "id": "dom-order-consistent-pos",
+  "source": "seeded",
+  "description": "RGAA 10.3.1 — l'ordre du DOM suit l'ordre de lecture visuel (étape 1 puis étape 2).",
+  "targetCriteria": ["10.3"],
+  "labels": {
+    "10.3": "conforming"
+  },
+  "heldOut": true
+}

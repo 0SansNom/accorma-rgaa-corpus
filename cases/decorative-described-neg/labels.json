@@ -1,0 +1,10 @@
+{
+  "id": "decorative-described-neg",
+  "source": "seeded",
+  "description": "RGAA 1.2.1 — image purement décorative pourvue d'une alternative descriptive non vide : elle n'est pas neutralisée pour les technologies d'assistance.",
+  "targetCriteria": ["1.2"],
+  "labels": {
+    "1.2": "non-conforming"
+  },
+  "heldOut": false
+}

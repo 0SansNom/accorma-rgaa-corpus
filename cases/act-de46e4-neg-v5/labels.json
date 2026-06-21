@@ -1,0 +1,15 @@
+{
+  "id": "act-de46e4-neg-v5",
+  "source": "act-r",
+  "description": "ACT de46e4 (lang attribute valid) : failed → 8.8 NC ; passed = validité seule, la pertinence 8.8 reste non testée. Cas ACT « Failed Example 5 » (d8ba52b5, approved).",
+  "targetCriteria": [
+    "8.8"
+  ],
+  "labels": {
+    "8.8": "non-conforming"
+  },
+  "heldOut": false,
+  "actRule": "de46e4",
+  "actTestcaseId": "d8ba52b5fa5e123def1f778821219aaec20ca0fe",
+  "actUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/de46e4/d8ba52b5fa5e123def1f778821219aaec20ca0fe.html"
+}

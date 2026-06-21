@@ -1,0 +1,12 @@
+{
+  "id": "rgaa11_3-neg-v7",
+  "source": "seeded",
+  "description": "RGAA 11.3.1 — des champs de même fonction portent des étiquettes différentes.",
+  "targetCriteria": [
+    "11.3"
+  ],
+  "labels": {
+    "11.3": "non-conforming"
+  },
+  "heldOut": true
+}

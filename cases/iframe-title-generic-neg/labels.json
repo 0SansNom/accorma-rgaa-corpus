@@ -1,0 +1,10 @@
+{
+  "id": "iframe-title-generic-neg",
+  "source": "seeded",
+  "description": "RGAA 2.2.1 — le titre du cadre (« cadre1 ») ne décrit pas son contenu.",
+  "targetCriteria": ["2.2"],
+  "labels": {
+    "2.2": "non-conforming"
+  },
+  "heldOut": false
+}

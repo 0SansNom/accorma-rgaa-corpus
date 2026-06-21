@@ -1,0 +1,12 @@
+{
+  "id": "rgaa11_10-neg-v3",
+  "source": "seeded",
+  "description": "RGAA 11.10.1 — le champ exige un format précis sans aucune aide à la saisie.",
+  "targetCriteria": [
+    "11.10"
+  ],
+  "labels": {
+    "11.10": "non-conforming"
+  },
+  "heldOut": true
+}

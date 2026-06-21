@@ -1,0 +1,12 @@
+{
+  "id": "rgaa8_7-neg-v16",
+  "source": "seeded",
+  "description": "RGAA 8.7.1 — le passage dans une autre langue n'est pas signalé par un attribut lang.",
+  "targetCriteria": [
+    "8.7"
+  ],
+  "labels": {
+    "8.7": "non-conforming"
+  },
+  "heldOut": false
+}

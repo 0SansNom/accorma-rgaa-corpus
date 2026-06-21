@@ -1,0 +1,12 @@
+{
+  "id": "rgaa5_5-pos-v11",
+  "source": "seeded",
+  "description": "RGAA 5.5.1 — la légende du tableau décrit son contenu.",
+  "targetCriteria": [
+    "5.5"
+  ],
+  "labels": {
+    "5.5": "conforming"
+  },
+  "heldOut": false
+}

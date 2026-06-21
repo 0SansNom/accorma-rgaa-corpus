@@ -1,0 +1,12 @@
+{
+  "id": "rgaa1_6-neg-v13",
+  "source": "seeded",
+  "description": "RGAA 1.6.1 — l'image complexe n'a ni description détaillée ni lien vers une description.",
+  "targetCriteria": [
+    "1.6"
+  ],
+  "labels": {
+    "1.6": "non-conforming"
+  },
+  "heldOut": true
+}

@@ -1,0 +1,12 @@
+{
+  "id": "rgaa11_13-neg-v11",
+  "source": "seeded",
+  "description": "RGAA 11.13 — la finalité du champ n'est pas identifiable (autocomplete absent).",
+  "targetCriteria": [
+    "11.13"
+  ],
+  "labels": {
+    "11.13": "non-conforming"
+  },
+  "heldOut": true
+}

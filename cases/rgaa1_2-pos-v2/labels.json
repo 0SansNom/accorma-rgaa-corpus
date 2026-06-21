@@ -1,0 +1,12 @@
+{
+  "id": "rgaa1_2-pos-v2",
+  "source": "seeded",
+  "description": "RGAA 1.2 — image décorative correctement ignorée par les technologies d'assistance.",
+  "targetCriteria": [
+    "1.2"
+  ],
+  "labels": {
+    "1.2": "conforming"
+  },
+  "heldOut": true
+}

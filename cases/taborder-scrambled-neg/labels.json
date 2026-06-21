@@ -1,0 +1,10 @@
+{
+  "id": "taborder-scrambled-neg",
+  "source": "seeded",
+  "description": "RGAA 12.8.1 — des tabindex positifs (3 puis 1) imposent un ordre de tabulation incohérent avec la lecture.",
+  "targetCriteria": ["12.8"],
+  "labels": {
+    "12.8": "non-conforming"
+  },
+  "heldOut": true
+}

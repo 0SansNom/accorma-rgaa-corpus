@@ -1,0 +1,12 @@
+{
+  "id": "rgaa8_6-pos-v13",
+  "source": "seeded",
+  "description": "RGAA 8.6.1 — le <title> décrit le sujet de la page et nomme le site.",
+  "targetCriteria": [
+    "8.6"
+  ],
+  "labels": {
+    "8.6": "conforming"
+  },
+  "heldOut": false
+}

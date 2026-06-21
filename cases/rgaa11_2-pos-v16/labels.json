@@ -1,0 +1,12 @@
+{
+  "id": "rgaa11_2-pos-v16",
+  "source": "seeded",
+  "description": "RGAA 11.2.1 — l'étiquette indique clairement la donnée attendue.",
+  "targetCriteria": [
+    "11.2"
+  ],
+  "labels": {
+    "11.2": "conforming"
+  },
+  "heldOut": true
+}

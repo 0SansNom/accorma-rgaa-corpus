@@ -1,0 +1,10 @@
+{
+  "id": "link-explicit-pos",
+  "source": "seeded",
+  "description": "RGAA 6.1.1 — l'intitulé du lien est compréhensible hors contexte (destination et nature explicites).",
+  "targetCriteria": ["6.1"],
+  "labels": {
+    "6.1": "conforming"
+  },
+  "heldOut": false
+}

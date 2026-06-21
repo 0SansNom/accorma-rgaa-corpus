@@ -1,0 +1,10 @@
+{
+  "id": "fields-grouped-pos",
+  "source": "seeded",
+  "description": "RGAA 11.4 — les boutons radio de même nature sont regroupés dans un fieldset.",
+  "targetCriteria": ["11.4"],
+  "labels": {
+    "11.4": "conforming"
+  },
+  "heldOut": false
+}

@@ -1,0 +1,10 @@
+{
+  "id": "lang-code-wrong-neg",
+  "source": "seeded",
+  "description": "RGAA 8.8.1 — le code de langue (lang=\"de\") ne correspond pas à la langue réelle du passage (anglais).",
+  "targetCriteria": ["8.8"],
+  "labels": {
+    "8.8": "non-conforming"
+  },
+  "heldOut": true
+}

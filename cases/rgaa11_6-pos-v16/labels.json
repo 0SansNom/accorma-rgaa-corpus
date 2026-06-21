@@ -1,0 +1,12 @@
+{
+  "id": "rgaa11_6-pos-v16",
+  "source": "seeded",
+  "description": "RGAA 11.6 — la légende du regroupement est pertinente.",
+  "targetCriteria": [
+    "11.6"
+  ],
+  "labels": {
+    "11.6": "conforming"
+  },
+  "heldOut": true
+}

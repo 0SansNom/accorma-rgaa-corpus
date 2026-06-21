@@ -1,0 +1,12 @@
+{
+  "id": "rgaa12_8-neg-v10",
+  "source": "seeded",
+  "description": "RGAA 12.8.1 — des tabindex positifs imposent un ordre de tabulation incohérent.",
+  "targetCriteria": [
+    "12.8"
+  ],
+  "labels": {
+    "12.8": "non-conforming"
+  },
+  "heldOut": false
+}
