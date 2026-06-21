@@ -57,8 +57,12 @@ every targeted criterion.
 
 ## Citing this corpus
 
-See `CITATION.cff`. If a Zenodo DOI has been minted for this release, cite that
-DOI directly; otherwise cite the accompanying paper.
+```
+Ndiaye, Akhmadou. (2026). Accorma RGAA Corpus (1.0.0) [Data set]. Zenodo.
+https://doi.org/10.5281/zenodo.20785145
+```
+
+See also `CITATION.cff`.
 
 ## Provenance
 

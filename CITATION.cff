@@ -13,6 +13,10 @@ authors:
     email: adrian.chifu@univ-amu.fr
 license: CC-BY-4.0
 date-released: "2026-06-21"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.20785145
+    description: "Zenodo archive of this dataset (v1.0.0)"
 preferred-citation:
   type: conference-paper
   title: "How Much Does an LLM Layer Add to Automated Accessibility Auditing? A Controlled Comparison of axe-core and an LLM-Augmented Pipeline on RGAA 4.1"
